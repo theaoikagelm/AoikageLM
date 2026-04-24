@@ -11,6 +11,8 @@
 **LLM-powered token trajectory prediction on Solana.**
 Five signal modules. One verdict. Horizon-aware forecasting.
 
+**$AOIKA** — `B1pmcPwiLn3YN1sXbcQ271ngEQoavEB9MkDAqPpjpump`
+
 </div>
 
 ---
